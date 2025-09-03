@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>أزرار التحكم في لعبة My Summer Car</title>
+    <title>دليل أزرار التحكم في لعبة My Summer Car</title>
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -12,8 +12,8 @@
             padding: 20px;
             background-color: #1a1a1a;
             color: #f0f0f0;
-            direction: rtl; /* اتجاه النص من اليمين لليسار */
-            text-align: right; /* محاذاة النص لليمين */
+            direction: rtl; /* Set text direction to right-to-left */
+            text-align: right;
         }
         .container {
             max-width: 900px;
@@ -24,16 +24,22 @@
             box-shadow: 0 0 20px rgba(0,0,0,0.5);
         }
         h1 {
-            color: #e0e0e0;
+            color: #ff9900;
             text-align: center;
             border-bottom: 2px solid #555;
             padding-bottom: 10px;
             margin-bottom: 30px;
         }
+        h2 {
+            color: #e0e0e0;
+            border-bottom: 1px solid #444;
+            padding-bottom: 5px;
+            margin-top: 25px;
+        }
         table {
             width: 100%;
             border-collapse: collapse;
-            margin-top: 20px;
+            margin-top: 15px;
         }
         th, td {
             border: 1px solid #444;
@@ -51,13 +57,6 @@
         tr:hover {
             background-color: #444;
         }
-        .category-heading {
-            background-color: #555;
-            color: #fff;
-            font-size: 1.2em;
-            font-weight: bold;
-            text-align: center;
-        }
     </style>
 </head>
 <body>
@@ -65,6 +64,9 @@
 <div class="container">
     <h1>أزرار التحكم في لعبة My Summer Car</h1>
 
+    <p>هذا الدليل يوضح الأزرار الافتراضية للتحكم في اللعبة، مقسمة حسب الفئات.</p>
+
+    <h2>أزرار تحكم اللاعب (Player Controls)</h2>
     <table>
         <thead>
             <tr>
@@ -73,113 +75,80 @@
             </tr>
         </thead>
         <tbody>
-            <tr>
-                <td colspan="2" class="category-heading">المشي والتفاعل</td>
-            </tr>
-            <tr>
-                <td>**W, A, S, D**</td>
-                <td>للحركة (أمام، يسار، خلف، يمين)</td>
-            </tr>
-            <tr>
-                <td>**Shift**</td>
-                <td>للركض</td>
-            </tr>
-            <tr>
-                <td>**Ctrl**</td>
-                <td>للانحناء</td>
-            </tr>
-            <tr>
-                <td>**Spacebar**</td>
-                <td>للقفز</td>
-            </tr>
-            <tr>
-                <td>**E**</td>
-                <td>للتفاعل مع الأشياء (التقاط، فتح أبواب، ركوب)</td>
-            </tr>
-            <tr>
-                <td>**F**</td>
-                <td>لإلقاء الشيء الذي تحمله</td>
-            </tr>
-            <tr>
-                <td>**Q**</td>
-                <td>لإلقاء الشيء على مسافة أقرب</td>
-            </tr>
-            <tr>
-                <td>**الزر الأيسر للماوس**</td>
-                <td>للالتقاط</td>
-            </tr>
-            <tr>
-                <td>**الزر الأيمن للماوس**</td>
-                <td>للاستخدام (مثل استخدام مفتاح الربط)</td>
-            </tr>
+            <tr><td>**W, A, S, D**</td><td>للحركة (أمام، يسار، خلف، يمين)</td></tr>
+            <tr><td>**F**</td><td>للتفاعل مع الأشياء (استخدام، التقاط)</td></tr>
+            <tr><td>**SPACE**</td><td>للقفز</td></tr>
+            <tr><td>**LEFTSHIFT**</td><td>للركض</td></tr>
+            <tr><td>**RETURN**</td><td>للدخول في وضع القيادة/الجلوس</td></tr>
+            <tr><td>**LEFTCONTROL**</td><td>لتكبير الرؤية (Zoom)</td></tr>
+            <tr><td>**C**</td><td>للانحناء</td></tr>
+            <tr><td>**Q**</td><td>للميل للأمام</td></tr>
+            <tr><td>**E**</td><td>للميل لليمين</td></tr>
+            <tr><td>**N**</td><td>لإطلاق الشتائم</td></tr>
+            <tr><td>**K**</td><td>للتحدث</td></tr>
+            <tr><td>**H**</td><td>للضرب</td></tr>
+            <tr><td>**J**</td><td>لدفع الأجسام</td></tr>
+            <tr><td>**M**</td><td>لإظهار الإصبع الأوسط</td></tr>
+            <tr><td>**P**</td><td>للتبول</td></tr>
+            <tr><td>**O**</td><td>لطلب توصيلة (Hitchhike)</td></tr>
+            <tr><td>**I**</td><td>للتدخين</td></tr>
+            <tr><td>**1**</td><td>للتبديل إلى وضع اليد (Hand Mode)</td></tr>
+            <tr><td>**2**</td><td>للتبديل إلى وضع الأدوات (Car Tool Mode)</td></tr>
+        </tbody>
+    </table>
 
+    <h2>أزرار تحكم السيارة (Car Controls)</h2>
+    <table>
+        <thead>
             <tr>
-                <td colspan="2" class="category-heading">القيادة</td>
+                <th>الزر</th>
+                <th>الوظيفة</th>
             </tr>
-            <tr>
-                <td>**W**</td>
-                <td>للضغط على دواسة الوقود (التسارع)</td>
-            </tr>
-            <tr>
-                <td>**S**</td>
-                <td>للفرملة</td>
-            </tr>
-            <tr>
-                <td>**A, D**</td>
-                <td>للتوجيه يميناً ويساراً</td>
-            </tr>
-            <tr>
-                <td>**Spacebar**</td>
-                <td>لفرملة اليد</td>
-            </tr>
-            <tr>
-                <td>**I**</td>
-                <td>لتشغيل/إطفاء المحرك</td>
-            </tr>
-            <tr>
-                <td>**P**</td>
-                <td>لوضع الركن</td>
-            </tr>
-            <tr>
-                <td>**H**</td>
-                <td>لاستخدام البوق</td>
-            </tr>
-            <tr>
-                <td>**L**</td>
-                <td>لتشغيل/إطفاء الأضواء الأمامية</td>
-            </tr>
-            <tr>
-                <td>**E**</td>
-                <td>للخروج من المركبة</td>
-            </tr>
-            <tr>
-                <td>**Q/E**</td>
-                <td>لتشغيل إشارات الانعطاف (اليسرى واليمنى)</td>
-            </tr>
-            <tr>
-                <td>**C**</td>
-                <td>لتغيير وضع الكاميرا</td>
-            </tr>
-            <tr>
-                <td>**R**</td>
-                <td>لتشغيل الراديو</td>
-            </tr>
+        </thead>
+        <tbody>
+            <tr><td>**W**</td><td>للتسارع (Throttle)</td></tr>
+            <tr><td>**S**</td><td>للفرملة (Brake)</td></tr>
+            <tr><td>**A, D**</td><td>للتوجيه (Steer)</td></tr>
+            <tr><td>**X**</td><td>للقابض (Clutch)</td></tr>
+            <tr><td>**Z**</td><td>لفرملة اليد (Handbrake)</td></tr>
+            <tr><td>**G, B**</td><td>لتغيير التروس (Shift Up/Down)</td></tr>
+            <tr><td>**L**</td><td>لتشغيل/إطفاء الأضواء</td></tr>
+            <tr><td>**K**</td><td>لتشغيل/إطفاء المساحات</td></tr>
+            <tr><td>**;**</td><td>لإشارة الانعطاف اليسرى</td></tr>
+            <tr><td>**: **</td><td>لإشارة الانعطاف اليمنى</td></tr>
+            <tr><td>**T**</td><td>لزيادة السرعة (Boost/Linelock)</td></tr>
+        </tbody>
+    </table>
 
+    <h2>أزرار الماوس (Mouse Controls)</h2>
+    <table>
+        <thead>
             <tr>
-                <td colspan="2" class="category-heading">العمل على السيارة</td>
+                <th>الزر</th>
+                <th>الوظيفة</th>
             </tr>
+        </thead>
+        <tbody>
+            <tr><td>**الزر الأيسر**</td><td>للالتقاط/التركيب/فك البراغي</td></tr>
+            <tr><td>**الزر الأيمن**</td><td>للاستخدام/شد البراغي</td></tr>
+            <tr><td>**عجلة الماوس**</td><td>لتدوير الأجسام أو تغيير حجم الأدوات</td></tr>
+        </tbody>
+    </table>
+
+    <h2>أزرار أخرى (Other Controls)</h2>
+    <table>
+        <thead>
             <tr>
-                <td>**الزر الأيسر للماوس**</td>
-                <td>لفك البراغي باستخدام مفتاح الربط</td>
+                <th>الزر</th>
+                <th>الوظيفة</th>
             </tr>
-            <tr>
-                <td>**الزر الأيمن للماوس**</td>
-                <td>لشد البراغي باستخدام مفتاح الربط</td>
-            </tr>
-            <tr>
-                <td>**عجلة الماوس**</td>
-                <td>لتغيير حجم مفتاح الربط</td>
-            </tr>
+        </thead>
+        <tbody>
+            <tr><td>**F1 / ESC**</td><td>لفتح/إغلاق قائمة الإعدادات</td></tr>
+            <tr><td>**F2**</td><td>لإظهار/إخفاء واجهة المستخدم (HUD)</td></tr>
+            <tr><td>**F3**</td><td>لإظهار/إخفاء المرايا</td></tr>
+            <tr><td>**F5**</td><td>لإعادة تحميل تصميم السيارة</td></tr>
+            <tr><td>**F9**</td><td>للتبديل إلى كاميرا التلفزيون</td></tr>
         </tbody>
     </table>
 </div>
